@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Details Form</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f2f2;
+}
+
+.container{
+    width:350px;
+    margin:30px auto;
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+}
+
+label{
+    font-weight:bold;
+}
+
+input, select, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#007bff;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056b3;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h2>Personal Details Form</h2>
+
+<form action="https://formsubmit.co/apu5154@gmail.com" method="POST">
+
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_subject" value="New Form Submission">
+<input type="hidden" name="_template" value="table">
+
+<label>Full Name</label>
+<input type="text" name="Full Name" required>
+
+<label>Email</label>
+<input type="email" name="Email" required>
+
+<label>Phone Number</label>
+<input type="tel" name="Phone Number" required>
+
+<label>Date of Birth</label>
+<input type="date" name="Date of Birth">
+
+<label>Gender</label>
+<select name="Gender">
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+
+<label>Occupation</label>
+<input type="text" name="Occupation">
+
+<label>Address</label>
+<textarea name="Address" rows="4"></textarea>
+
+<button type="submit">Submit</button>
+<script>
+document.getElementById("myForm").addEventListener("submit", function () {
+    setTimeout(() => {
+        this.reset();
+    }, 1000);
+});
+</script>
+    
+</form>
+
+</div>
+    
+
+</body>
+</html>
